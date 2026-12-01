@@ -139,3 +139,9 @@ for education, business and everyday challenges.
 
 </div>
 
+<div align="center">
+  <img src="github-banner.png"
+       width="100%"
+       alt="Oyekola Daniel - Developer, Data Analyst and Mathematics Expert">
+</div>
+
