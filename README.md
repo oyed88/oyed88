@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Oyekola Daniel
 
-<!--
-**oyed88/oyed88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Data Analyst | Mathematics Expert
 
-Here are some ideas to get you started:
+I combine technology, data and mathematical
+problem-solving to develop innovative solutions
+for education, business and everyday challenges.
 
-- 🔭 I’m currently working on website development project
-- 🌱 I’m currently learning frontend software development with ALX
-- 👯 I’m looking to collaborate on joint  and personal projects
-- 🤔 I’m looking for help with many projects as i go on this platform
-- 💬 Ask me about Data Analysis and frontend development
-- 📫 How to reach me: oye88real@yahoo.com (+234-8149769770)
-- 😄 Pronouns: He
-- ⚡ Fun fact: ...time is money
--->
+## 🚀 About Me
+
+- 👨‍💻 Software Developer passionate about building digital solutions.
+- 📊 Data Analyst interested in data-driven decision-making.
+- 📐 Mathematics Expert with a passion for teaching
+  and simplifying complex mathematical concepts.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🎓 ALX Software Engineering and 3MTT Data Science learner.
+- 🌍 Passionate about educational technology and digital innovation.
+- 🤝 Open to collaboration, internships and professional opportunities.
